@@ -8,3 +8,4 @@ set_location_assignment PIN_C10 -to led[7]
 set_location_assignment PIN_D8  -to led[8]
 
 set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to led*
+set_instance_assignment -name CURRENT_STRENGTH_NEW "MAXIMUM CURRENT" -to led*
